@@ -107,7 +107,7 @@ This repository documents my approach to solving the lab — with an emphasis on
 **Zain Sial**
 Cybersecurity Student
 🔗 GitHub: [github.com/zainsial866](https://github.com/zainsial866)
-🌐 Portfolio: [zainsial.com](https://zainsial.com)
+
 
 ---
 
